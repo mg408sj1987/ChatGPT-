@@ -1,8 +1,8 @@
 ---
-name: Feature request
-about: Suggest an idea for this project
-title: ''
-labels: ''
+name: 'GitHub Text Search'
+about: Suggest an idea for GitHub text search
+title: 'GitHub Text Search: '
+labels: 'enhancement'
 assignees: ''
 
 ---
